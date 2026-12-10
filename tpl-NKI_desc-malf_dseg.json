@@ -1,0 +1,5 @@
+{
+  "note": {
+    "Description": "Remarks on the label. 'no voxels in the image': the label is in the MICCAI 2012 label list, but no voxel of the segmentation has it."
+  }
+}
